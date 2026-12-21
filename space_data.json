@@ -1,0 +1,151 @@
+{
+  "generated_at_utc": "2026-09-19T19:55:52Z",
+  "iss_orbit": {
+    "status": "success",
+    "source": "CelesTrak GP (TLE)",
+    "source_url": "https://celestrak.org/NORAD/elements/gp.php?CATNR=25544&FORMAT=tle",
+    "fetch_time_utc": "2026-09-19T19:55:49Z",
+    "data": {
+      "name": "ISS (ZARYA)",
+      "norad_id": "25544",
+      "line1": "1 25544U 98067A   26262.30395647  .00006211  00000+0  12007-3 0  9997",
+      "line2": "2 25544  51.6308 194.2901 0004815 157.3949 202.7252 15.49175317586346",
+      "epoch_utc": "2026-09-19 07:17 UTC",
+      "age_hours": 12.65
+    }
+  },
+  "space_weather": {
+    "status": "success",
+    "source": "NOAA SWPC 3-Day Forecast",
+    "source_url": "https://www.swpc.noaa.gov/products/3-day-forecast",
+    "fetch_time_utc": "2026-09-19T19:55:51Z",
+    "data": {
+      "current_kp": 0.67,
+      "forecast_points": [
+        {
+          "time_utc": "2026-09-19 00:00 UTC",
+          "kp_index": "2.33",
+          "kp_numeric": 2.33
+        },
+        {
+          "time_utc": "2026-09-19 03:00 UTC",
+          "kp_index": "2.67",
+          "kp_numeric": 2.67
+        },
+        {
+          "time_utc": "2026-09-19 06:00 UTC",
+          "kp_index": "1.67",
+          "kp_numeric": 1.67
+        },
+        {
+          "time_utc": "2026-09-19 09:00 UTC",
+          "kp_index": "1.67",
+          "kp_numeric": 1.67
+        },
+        {
+          "time_utc": "2026-09-19 12:00 UTC",
+          "kp_index": "1.67",
+          "kp_numeric": 1.67
+        },
+        {
+          "time_utc": "2026-09-19 15:00 UTC",
+          "kp_index": "0.67",
+          "kp_numeric": 0.67
+        },
+        {
+          "time_utc": "2026-09-19 18:00 UTC",
+          "kp_index": "0.67",
+          "kp_numeric": 0.67
+        },
+        {
+          "time_utc": "2026-09-19 21:00 UTC",
+          "kp_index": "1.67",
+          "kp_numeric": 1.67
+        },
+        {
+          "time_utc": "2026-09-20 00:00 UTC",
+          "kp_index": "1.67",
+          "kp_numeric": 1.67
+        },
+        {
+          "time_utc": "2026-09-20 03:00 UTC",
+          "kp_index": "2.00",
+          "kp_numeric": 2.0
+        },
+        {
+          "time_utc": "2026-09-20 06:00 UTC",
+          "kp_index": "1.67",
+          "kp_numeric": 1.67
+        },
+        {
+          "time_utc": "2026-09-20 09:00 UTC",
+          "kp_index": "1.33",
+          "kp_numeric": 1.33
+        },
+        {
+          "time_utc": "2026-09-20 12:00 UTC",
+          "kp_index": "0.67",
+          "kp_numeric": 0.67
+        },
+        {
+          "time_utc": "2026-09-20 15:00 UTC",
+          "kp_index": "1.33",
+          "kp_numeric": 1.33
+        },
+        {
+          "time_utc": "2026-09-20 18:00 UTC",
+          "kp_index": "1.33",
+          "kp_numeric": 1.33
+        },
+        {
+          "time_utc": "2026-09-20 21:00 UTC",
+          "kp_index": "1.67",
+          "kp_numeric": 1.67
+        },
+        {
+          "time_utc": "2026-09-21 00:00 UTC",
+          "kp_index": "1.67",
+          "kp_numeric": 1.67
+        },
+        {
+          "time_utc": "2026-09-21 03:00 UTC",
+          "kp_index": "2.00",
+          "kp_numeric": 2.0
+        },
+        {
+          "time_utc": "2026-09-21 06:00 UTC",
+          "kp_index": "1.67",
+          "kp_numeric": 1.67
+        },
+        {
+          "time_utc": "2026-09-21 09:00 UTC",
+          "kp_index": "1.33",
+          "kp_numeric": 1.33
+        },
+        {
+          "time_utc": "2026-09-21 12:00 UTC",
+          "kp_index": "0.67",
+          "kp_numeric": 0.67
+        },
+        {
+          "time_utc": "2026-09-21 15:00 UTC",
+          "kp_index": "1.33",
+          "kp_numeric": 1.33
+        },
+        {
+          "time_utc": "2026-09-21 18:00 UTC",
+          "kp_index": "1.33",
+          "kp_numeric": 1.33
+        },
+        {
+          "time_utc": "2026-09-21 21:00 UTC",
+          "kp_index": "1.67",
+          "kp_numeric": 1.67
+        }
+      ],
+      "max_kp_in_forecast": 2.67,
+      "forecast_issued": "2026 Sep 19 1230 UTC"
+    }
+  },
+  "disclaimer": "Сервис является исследовательским прототипом. Решение о допуске к ВКД принимают уполномоченные специалисты."
+}

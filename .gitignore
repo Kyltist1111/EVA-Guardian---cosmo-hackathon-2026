@@ -1,0 +1,11 @@
+# Секреты и локальная конфигурация
+.env
+.env.*
+!.env.example
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.vscode/
+# Файлы, обновляемые во время работы

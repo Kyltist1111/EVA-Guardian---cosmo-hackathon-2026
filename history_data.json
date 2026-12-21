@@ -1,0 +1,20 @@
+{
+  "2024-05-10": {
+    "date": "2024-05-10",
+    "max_kp": 9,
+    "description": "G5 Extreme Geomagnetic Storm - максимальная активность",
+    "source": "NOAA NCEI Archive"
+  },
+  "2024-05-20": {
+    "date": "2024-05-20",
+    "max_kp": 3,
+    "description": "Спокойные условия, Kp в норме",
+    "source": "NOAA NCEI Archive"
+  },
+  "2024-06-15": {
+    "date": "2024-06-15",
+    "max_kp": 5,
+    "description": "Умеренная геомагнитная активность",
+    "source": "NOAA NCEI Archive"
+  }
+}

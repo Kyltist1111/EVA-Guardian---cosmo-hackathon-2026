@@ -1,0 +1,8 @@
+{
+  "mock_noaa": false,
+  "mock_tle": false,
+  "last_success": {
+    "noaa": "2026-09-19T19:55:51Z",
+    "tle": "2026-09-19T19:55:49Z"
+  }
+}
